@@ -1,0 +1,17 @@
+<h2>Gestión de Cursos</h2>
+
+<a routerLink="/cursos/nuevo">➕ Nuevo Curso</a>
+
+<ul>
+  <li *ngFor="let c of cursos">
+    <strong>{{ c.nombre }}</strong> - {{ c.docente }}
+    <br>
+    {{ c.categoria }} | {{ c.modalidad }}
+
+    <br><br>
+
+    <a [routerLink]="['/cursos/detalle', c.id]">👁 Ver</a>
+    |
+    <a [routerLink]="['/cursos/editar', c.id]">✏ Editar</a>
+  </li>
+</ul>
